@@ -1,0 +1,21 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".github/workflows/verify.yml": "b79918970b5d9954bc1298a3a018458cf68fa96bdc7a58dfacd13330d9e49463",
+  ".gitignore": "71504aa145a3e74057c2f2eb5990c8c27b72084aa4733c2aa4d7d6b6bca1b32a",
+  "CITATION.cff": "5e8af01355bc7de5bded5ef540d368aeef5a03e8896af435327814be57bfaeb2",
+  "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+  "PrimitiveWords.lean": "a3f89390a33f259f038ad432d8d9e8c1c9ad9cfd0171f410e8d3422d4d944fcb",
+  "PrimitiveWords/Alphabet.lean": "f84884193aa787c9ed2ebd16bc772b6f12cec5031b9cfd13c8988a1c2bc5f2a3",
+  "PrimitiveWords/ClosedWalk.lean": "c351bfb9364b5a116a9657dd3e54f26021b002b58a0cf1ea7b21394dc3ae6c63",
+  "PrimitiveWords/Counting.lean": "8c5ef7356c54b0cb84478a0ad6e949c18cdc2f3c29cfaddce39442977ce0416f",
+  "PrimitiveWords/Power.lean": "5c6215d824e81b809458deb8f3f1c10955e8d2b754a1f3650204ae22beffddc8",
+  "PrimitiveWords/Primitive.lean": "e7df1495b40cd9e33c4d7db8a85fff123ee8f98dac7778e7233beb8e71cf3848",
+  "PrimitiveWords/Quiver.lean": "bb98b323b83b86ae02388010a569400898bd52fc24572a100e2ba1b97f8e287f",
+  "README.md": "26d02e274ca099fb7b9fccea745b19ad59dac6197f97dfa649792f91c362abd0",
+  "lake-manifest.json": "e4a296ad2ee4f68be55d3b9403e9ad37aa29af97aad764c3db186ad21ef0a4d9",
+  "lakefile.toml": "7aaca5a46353c95405fa359e5e5c75035b43ff394e9be186968097b6de8c118f",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "scripts/Inspect.lean.in": "36e80ae9b2831ac6eebb43d43644d8c039de8957d7e91650797135a9df3fe27f",
+  "scripts/audit.py": "1061e3028f048a09071ea6890667a34456a06f0b1652781a17f4f780ecc20798",
+  "scripts/declarations.json": "9215a24c0689f518d8b9689ccc09f20b41ac995dbae5f10fb44679055d61a898"
+}
